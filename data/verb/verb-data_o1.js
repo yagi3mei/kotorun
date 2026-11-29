@@ -8,7 +8,7 @@ export default [
     question3: "（じゅぎょうが おわります）",
     questionSpeech: "じゅぎょうがおわります",
 
-    stem: "終わり",
+    stem: "終わ",
     image: "owarimasu.png",
 
     dictionary: {
@@ -112,7 +112,7 @@ export default [
     question3: "（プールで およぎます）",
     questionSpeech: "ぷーるでおよぎます",
 
-    stem: "泳ぎ",
+    stem: "泳",
     image: "oyogimasu.png",
 
     dictionary: {
@@ -164,7 +164,7 @@ export default [
     question3: "（つくえに ほんを おきます）",
     questionSpeech: "つくえにほんをおきます",
 
-    stem: "置き",
+    stem: "置",
     image: "okimasu2.png",
 
     dictionary: {

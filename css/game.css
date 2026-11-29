@@ -121,6 +121,11 @@
     font-weight: normal;
 }
 
+/* モーダル内のクリック案内 */
+.modal-click-guide {
+    margin: 12px 0 !important;
+}
+
 .result-modal-content button {
     margin: 10px;
     padding: 12px 20px;
@@ -151,6 +156,24 @@
     object-fit: contain;
 }
 
+/* バッジ獲得モーダルの見出しとランナー */
+.badge-modal-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+/* 見出し */
+.badge-modal-header h2 {
+    margin: 0;
+}
+
+/* ランナー */
+#badge-modal-runner {
+    width: 40px;
+    height: auto;
+}
 
 /* =====================
    選択肢エリア

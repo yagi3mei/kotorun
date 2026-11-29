@@ -344,3 +344,16 @@
     height: auto;
     justify-self: center;
 }
+
+/* モーダル内のクリック案内 */
+.modal-click-guide {
+    margin: 12px 0;
+}
+
+/* モーダル内の英語表記 */
+.modal-english {
+    display: block;
+    font-size: 0.65em;
+    color: #666;
+    font-weight: normal;
+}

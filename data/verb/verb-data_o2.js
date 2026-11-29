@@ -60,7 +60,7 @@ export default [
     question3: "（にほんごは\u00A0むずかしいと\u00A0おもいます）",
     questionSpeech: "にほんごわむずかしいとおもいます",
 
-    stem: "思い",
+    stem: "思",
     image: "omoimasu.png",
 
     dictionary: {
@@ -112,7 +112,7 @@ export default [
     question3: "（にもつを おくります）",
     questionSpeech: "にもつをおくります",
 
-    stem: "送り",
+    stem: "送",
     image: "okurimasu.png",
 
     dictionary: {

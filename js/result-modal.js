@@ -16,57 +16,58 @@ let resultModal = null;
 let modalCallbacks = {};
 
 
+
 /* =========================================
-   都道府県名の対応表
+   都道府県名と読み上げ用データ
 ========================================= */
 const PREFECTURE_NAMES = {
-    aichi: "愛知県",
-    akita: "秋田県",
-    aomori: "青森県",
-    chiba: "千葉県",
-    ehime: "愛媛県",
-    fukui: "福井県",
-    fukuoka: "福岡県",
-    fukushima: "福島県",
-    gifu: "岐阜県",
-    gunma: "群馬県",
-    hiroshima: "広島県",
-    hokkaido: "北海道",
-    hyogo: "兵庫県",
-    ibaraki: "茨城県",
-    ishikawa: "石川県",
-    iwate: "岩手県",
-    kagawa: "香川県",
-    kagoshima: "鹿児島県",
-    kanagawa: "神奈川県",
-    kochi: "高知県",
-    kumamoto: "熊本県",
-    kyoto: "京都府",
-    mie: "三重県",
-    miyagi: "宮城県",
-    miyazaki: "宮崎県",
-    nagano: "長野県",
-    nagasaki: "長崎県",
-    nara: "奈良県",
-    niigata: "新潟県",
-    oita: "大分県",
-    okayama: "岡山県",
-    okinawa: "沖縄県",
-    osaka: "大阪府",
-    saga: "佐賀県",
-    saitama: "埼玉県",
-    shiga: "滋賀県",
-    shimane: "島根県",
-    shizuoka: "静岡県",
-    tochigi: "栃木県",
-    tokushima: "徳島県",
-    tokyo: "東京都",
-    tottori: "鳥取県",
-    toyama: "富山県",
-    wakayama: "和歌山県",
-    yamagata: "山形県",
-    yamaguchi: "山口県",
-    yamanashi: "山梨県"
+    aichi: { name: "愛知県", speech: "あいちけん" },
+    akita: { name: "秋田県", speech: "あきたけん" },
+    aomori: { name: "青森県", speech: "あおもりけん" },
+    chiba: { name: "千葉県", speech: "ちばけん" },
+    ehime: { name: "愛媛県", speech: "えひめけん" },
+    fukui: { name: "福井県", speech: "ふくいけん" },
+    fukuoka: { name: "福岡県", speech: "ふくおかけん" },
+    fukushima: { name: "福島県", speech: "ふくしまけん" },
+    gifu: { name: "岐阜県", speech: "ぎふけん" },
+    gunma: { name: "群馬県", speech: "ぐんまけん" },
+    hiroshima: { name: "広島県", speech: "ひろしまけん" },
+    hokkaido: { name: "北海道", speech: "ほっかいどう" },
+    hyogo: { name: "兵庫県", speech: "ひょうごけん" },
+    ibaraki: { name: "茨城県", speech: "いばらきけん" },
+    ishikawa: { name: "石川県", speech: "いしかわけん" },
+    iwate: { name: "岩手県", speech: "いわてけん" },
+    kagawa: { name: "香川県", speech: "かがわけん" },
+    kagoshima: { name: "鹿児島県", speech: "かごしまけん" },
+    kanagawa: { name: "神奈川県", speech: "かながわけん" },
+    kochi: { name: "高知県", speech: "こうちけん" },
+    kumamoto: { name: "熊本県", speech: "くまもとけん" },
+    kyoto: { name: "京都府", speech: "きょうとふ" },
+    mie: { name: "三重県", speech: "みえけん" },
+    miyagi: { name: "宮城県", speech: "みやぎけん" },
+    miyazaki: { name: "宮崎県", speech: "みやざきけん" },
+    nagano: { name: "長野県", speech: "ながのけん" },
+    nagasaki: { name: "長崎県", speech: "ながさきけん" },
+    nara: { name: "奈良県", speech: "ならけん" },
+    niigata: { name: "新潟県", speech: "にいがたけん" },
+    oita: { name: "大分県", speech: "おおいたけん" },
+    okayama: { name: "岡山県", speech: "おかやまけん" },
+    okinawa: { name: "沖縄県", speech: "おきなわけん" },
+    osaka: { name: "大阪府", speech: "おおさかふ" },
+    saga: { name: "佐賀県", speech: "さがけん" },
+    saitama: { name: "埼玉県", speech: "さいたまけん" },
+    shiga: { name: "滋賀県", speech: "しがけん" },
+    shimane: { name: "島根県", speech: "しまねけん" },
+    shizuoka: { name: "静岡県", speech: "しずおかけん" },
+    tochigi: { name: "栃木県", speech: "とちぎけん" },
+    tokushima: { name: "徳島県", speech: "とくしまけん" },
+    tokyo: { name: "東京都", speech: "とうきょうと" },
+    tottori: { name: "鳥取県", speech: "とっとりけん" },
+    toyama: { name: "富山県", speech: "とやまけん" },
+    wakayama: { name: "和歌山県", speech: "わかやまけん" },
+    yamagata: { name: "山形県", speech: "やまがたけん" },
+    yamaguchi: { name: "山口県", speech: "やまぐちけん" },
+    yamanashi: { name: "山梨県", speech: "やまなしけん" }
 };
 
 
@@ -88,15 +89,58 @@ function getEarnedPrefectureNames(earnedBadges) {
     // 重複を除いて都道府県名に変換
     return [...new Set(prefectureCodes)]
         .filter(code => code && PREFECTURE_NAMES[code])
-        .map(code => PREFECTURE_NAMES[code]);
+        .map(code => PREFECTURE_NAMES[code].name);
 
 }
+
+
+
+
+/* =========================================
+   バッジ獲得モーダルのランナー
+========================================= */
+
+function setupBadgeModalRunner() {
+
+    const runner = document.getElementById("badge-modal-runner");
+
+    // ランナーのアニメーション
+    let runnerFrame = 1;
+
+    setInterval(() => {
+
+        runnerFrame = runnerFrame === 1 ? 2 : 1;
+
+        runner.src =
+            `images/badges/runner/runner_0${runnerFrame}.png`;
+
+    }, 500);
+
+
+    // ランナーをクリックしたときの読み上げ
+    runner.addEventListener("click", () => {
+
+        speechSynthesis.cancel();
+
+        const speech =
+            new SpeechSynthesisUtterance(runnerSpeech);
+
+        speech.lang = "ja-JP";
+        speech.rate = 0.9;
+
+        speechSynthesis.speak(speech);
+
+    });
+
+}
+
 
 
 /* =========================================
    バッジ獲得モーダルを生成
 ========================================= */
 let badgeModal = null;
+let runnerSpeech = "バッジをゲットだぜ！";
 
 function createBadgeModal() {
 
@@ -110,19 +154,37 @@ function createBadgeModal() {
     badgeModal.id = "badge-modal";
     badgeModal.className = "result-modal hidden";
 
+    
     badgeModal.innerHTML = `
 
         <div class="result-modal-content">
 
-            <h2>
-                バッジゲット！
-                <span class="modal-english">Badge Earned!</span>
-            </h2>
+            <div class="badge-modal-header">
+
+                <h2>
+                    バッジゲット！
+                    <span class="modal-english">Badge Earned!</span>
+                </h2>
+
+                <img
+                    id="badge-modal-runner"
+                    src="images/badges/runner/runner_01.png"
+                    alt="ランナー"
+                >
+
+            </div>
 
             <p id="earned-prefectures"></p>
             <p class="modal-english">You got a badge!</p>
 
             <div id="earned-badge-images"></div>
+
+            <p class="modal-click-guide">
+                バッジやランナーをクリックしてね！
+                <span class="modal-english">
+                    Click the badges or the runner!
+                </span>
+            </p>
 
             <button id="badge-ok-btn">
                 OK
@@ -132,8 +194,10 @@ function createBadgeModal() {
 
     `;
 
+
     // bodyに追加
     document.body.appendChild(badgeModal);
+    setupBadgeModalRunner();
 
     // OKボタンの処理
     document.getElementById("badge-ok-btn").addEventListener("click", () => {
@@ -160,6 +224,25 @@ function showBadgeModal(earnedBadges) {
     const prefectureNames =
         getEarnedPrefectureNames(earnedBadges);
 
+    // 読み上げ用の都道府県名
+    const prefectureCodes = earnedBadges.map(badge => {
+
+        const match = badge.image.match(
+            /^\d{2}_\d{2}_\d{2}_([a-z]+)_/
+        );
+
+        return match ? match[1] : null;
+
+    });
+
+    const prefectureSpeech = [...new Set(prefectureCodes)]
+        .filter(code => code && PREFECTURE_NAMES[code])
+        .map(code => PREFECTURE_NAMES[code].speech);
+
+    // ランナーの読み上げ内容
+    runnerSpeech =
+        `${prefectureSpeech.join("と")}のバッジをゲットだぜ！`;
+        
     document.getElementById(
         "earned-prefectures"
     ).textContent =
@@ -172,6 +255,7 @@ function showBadgeModal(earnedBadges) {
 
     badgeImages.replaceChildren();
 
+    
     earnedBadges.forEach(badge => {
 
         const img = document.createElement("img");
@@ -179,9 +263,25 @@ function showBadgeModal(earnedBadges) {
         img.src = `./images/badges/${badge.image}`;
         img.alt = "獲得したバッジ";
 
+        // バッジをクリックしたときの読み上げ
+        img.addEventListener("click", () => {
+
+            speechSynthesis.cancel();
+
+            const speech =
+                new SpeechSynthesisUtterance(badge.speech);
+
+            speech.lang = "ja-JP";
+            speech.rate = 0.9;
+
+            speechSynthesis.speak(speech);
+
+        });
+
         badgeImages.appendChild(img);
 
     });
+
 
 
     // モーダルを表示

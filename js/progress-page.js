@@ -121,54 +121,55 @@ function getEarnedPrefectureNumbers(lastBadgeId) {
 /* =========================
    県番号とSVGファイル名と日本語名の対応表
 ========================= */
+
 const PREFECTURE_FILES = {
-    "01": { file: "Hokkaido", name: "北海道" },
-    "02": { file: "Aomori", name: "青森県" },
-    "03": { file: "Akita", name: "秋田県" },
-    "04": { file: "Yamagata", name: "山形県" },
-    "05": { file: "Niigata", name: "新潟県" },
-    "06": { file: "Nagano", name: "長野県" },
-    "07": { file: "Toyama", name: "富山県" },
-    "08": { file: "Ishikawa", name: "石川県" },
-    "09": { file: "Fukui", name: "福井県" },
-    "10": { file: "Shiga", name: "滋賀県" },
-    "11": { file: "Kyoto", name: "京都府" },
-    "12": { file: "Hyogo", name: "兵庫県" },
-    "13": { file: "Tottori", name: "鳥取県" },
-    "14": { file: "Shimane", name: "島根県" },
-    "15": { file: "Yamaguchi", name: "山口県" },
-    "16": { file: "Fukuoka", name: "福岡県" },
-    "17": { file: "Saga", name: "佐賀県" },
-    "18": { file: "Nagasaki", name: "長崎県" },
-    "19": { file: "Kumamoto", name: "熊本県" },
-    "20": { file: "Kagoshima", name: "鹿児島県" },
-    "21": { file: "Okinawa", name: "沖縄県" },
-    "22": { file: "Miyazaki", name: "宮崎県" },
-    "23": { file: "Oita", name: "大分県" },
-    "24": { file: "Kochi", name: "高知県" },
-    "25": { file: "Tokushima", name: "徳島県" },
-    "26": { file: "Kagawa", name: "香川県" },
-    "27": { file: "Ehime", name: "愛媛県" },
-    "28": { file: "Hiroshima", name: "広島県" },
-    "29": { file: "Okayama", name: "岡山県" },
-    "30": { file: "Osaka", name: "大阪府" },
-    "31": { file: "Nara", name: "奈良県" },
-    "32": { file: "Wakayama", name: "和歌山県" },
-    "33": { file: "Mie", name: "三重県" },
-    "34": { file: "Gifu", name: "岐阜県" },
-    "35": { file: "Aichi", name: "愛知県" },
-    "36": { file: "Shizuoka", name: "静岡県" },
-    "37": { file: "Yamanashi", name: "山梨県" },
-    "38": { file: "Kanagawa", name: "神奈川県" },
-    "39": { file: "Tokyo", name: "東京都" },
-    "40": { file: "Saitama", name: "埼玉県" },
-    "41": { file: "Gunma", name: "群馬県" },
-    "42": { file: "Tochigi", name: "栃木県" },
-    "43": { file: "Chiba", name: "千葉県" },
-    "44": { file: "Ibaraki", name: "茨城県" },
-    "45": { file: "Fukushima", name: "福島県" },
-    "46": { file: "Miyagi", name: "宮城県" },
-    "47": { file: "Iwate", name: "岩手県" }
+    "01": { file: "Hokkaido", name: "北海道", speech: "ほっかいどう" },
+    "02": { file: "Aomori", name: "青森県", speech: "あおもりけん" },
+    "03": { file: "Akita", name: "秋田県", speech: "あきたけん" },
+    "04": { file: "Yamagata", name: "山形県", speech: "やまがたけん" },
+    "05": { file: "Niigata", name: "新潟県", speech: "にいがたけん" },
+    "06": { file: "Nagano", name: "長野県", speech: "ながのけん" },
+    "07": { file: "Toyama", name: "富山県", speech: "とやまけん" },
+    "08": { file: "Ishikawa", name: "石川県", speech: "いしかわけん" },
+    "09": { file: "Fukui", name: "福井県", speech: "ふくいけん" },
+    "10": { file: "Shiga", name: "滋賀県", speech: "しがけん" },
+    "11": { file: "Kyoto", name: "京都府", speech: "きょうとふ" },
+    "12": { file: "Hyogo", name: "兵庫県", speech: "ひょうごけん" },
+    "13": { file: "Tottori", name: "鳥取県", speech: "とっとりけん" },
+    "14": { file: "Shimane", name: "島根県", speech: "しまねけん" },
+    "15": { file: "Yamaguchi", name: "山口県", speech: "やまぐちけん" },
+    "16": { file: "Fukuoka", name: "福岡県", speech: "ふくおかけん" },
+    "17": { file: "Saga", name: "佐賀県", speech: "さがけん" },
+    "18": { file: "Nagasaki", name: "長崎県", speech: "ながさきけん" },
+    "19": { file: "Kumamoto", name: "熊本県", speech: "くまもとけん" },
+    "20": { file: "Kagoshima", name: "鹿児島県", speech: "かごしまけん" },
+    "21": { file: "Okinawa", name: "沖縄県", speech: "おきなわけん" },
+    "22": { file: "Miyazaki", name: "宮崎県", speech: "みやざきけん" },
+    "23": { file: "Oita", name: "大分県", speech: "おおいたけん" },
+    "24": { file: "Kochi", name: "高知県", speech: "こうちけん" },
+    "25": { file: "Tokushima", name: "徳島県", speech: "とくしまけん" },
+    "26": { file: "Kagawa", name: "香川県", speech: "かがわけん" },
+    "27": { file: "Ehime", name: "愛媛県", speech: "えひめけん" },
+    "28": { file: "Hiroshima", name: "広島県", speech: "ひろしまけん" },
+    "29": { file: "Okayama", name: "岡山県", speech: "おかやまけん" },
+    "30": { file: "Osaka", name: "大阪府", speech: "おおさかふ" },
+    "31": { file: "Nara", name: "奈良県", speech: "ならけん" },
+    "32": { file: "Wakayama", name: "和歌山県", speech: "わかやまけん" },
+    "33": { file: "Mie", name: "三重県", speech: "みえけん" },
+    "34": { file: "Gifu", name: "岐阜県", speech: "ぎふけん" },
+    "35": { file: "Aichi", name: "愛知県", speech: "あいちけん" },
+    "36": { file: "Shizuoka", name: "静岡県", speech: "しずおかけん" },
+    "37": { file: "Yamanashi", name: "山梨県", speech: "やまなしけん" },
+    "38": { file: "Kanagawa", name: "神奈川県", speech: "かながわけん" },
+    "39": { file: "Tokyo", name: "東京都", speech: "とうきょうと" },
+    "40": { file: "Saitama", name: "埼玉県", speech: "さいたまけん" },
+    "41": { file: "Gunma", name: "群馬県", speech: "ぐんまけん" },
+    "42": { file: "Tochigi", name: "栃木県", speech: "とちぎけん" },
+    "43": { file: "Chiba", name: "千葉県", speech: "ちばけん" },
+    "44": { file: "Ibaraki", name: "茨城県", speech: "いばらきけん" },
+    "45": { file: "Fukushima", name: "福島県", speech: "ふくしまけん" },
+    "46": { file: "Miyagi", name: "宮城県", speech: "みやぎけん" },
+    "47": { file: "Iwate", name: "岩手県", speech: "いわてけん" }
 };
 
 
@@ -570,6 +571,7 @@ function displayPrefectureName(prefectureNumber) {
 }
 
 
+
 /* =========================
    獲得済みバッジをモーダルに表示
 ========================= */
@@ -596,6 +598,22 @@ function displayPrefectureBadges(prefectureNumber, lastBadgeId) {
         badgeImage.src = `images/badges/${badge.image}`;
         badgeImage.alt = "";
 
+        // バッジをクリックしたときの読み上げ
+        badgeImage.addEventListener("click", () => {
+
+            speechSynthesis.cancel();
+
+            const speech = new SpeechSynthesisUtterance(
+                badge.speech
+            );
+
+            speech.lang = "ja-JP";
+            speech.rate = 0.9;
+
+            speechSynthesis.speak(speech);
+
+        });
+
         badgeContainer.appendChild(badgeImage);
     });
 }
@@ -612,10 +630,30 @@ function openPrefectureModal(prefectureNumber, lastBadgeId) {
     // 獲得済みバッジを表示
     displayPrefectureBadges(prefectureNumber, lastBadgeId);
 
+    // モーダル内のランナー
+    const modalRunner = document.getElementById("modal-runner");
+
+    // ランナーをクリックしたときの読み上げ
+    modalRunner.onclick = () => {
+
+        speechSynthesis.cancel();
+
+        const speech = new SpeechSynthesisUtterance(
+            PREFECTURE_FILES[prefectureNumber]?.speech ?? ""
+        );
+
+        speech.lang = "ja-JP";
+        speech.rate = 0.9;
+
+        speechSynthesis.speak(speech);
+
+    };
+
     // モーダルを表示
     document.getElementById("prefecture-modal")
         .hidden = false;
 }
+
 
 
 /* =========================
