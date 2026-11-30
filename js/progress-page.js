@@ -396,7 +396,7 @@ function displayLearningRecords(progress) {
 /* =========================
    日本一周の進捗情報を表示
 ========================= */
-function displayMapProgress(lastBadgeId) {
+function displayMapProgress(lastBadgeId, points) {
 
     // 獲得済みバッジを取得
     const earnedBadges = badgeList.filter(
@@ -408,6 +408,9 @@ function displayMapProgress(lastBadgeId) {
 
     // 全バッジ数
     const totalBadgeCount = badgeList.length;
+
+    // 次のバッジまでの残りポイント
+    const remainingPoints = 20 - points;
 
     // 最後に獲得したバッジ
     const lastEarnedBadge =
@@ -428,6 +431,9 @@ function displayMapProgress(lastBadgeId) {
     document.getElementById("badge-total-ja")
         .textContent = totalBadgeCount;
 
+    document.getElementById("remaining-points-ja")
+        .textContent = remainingPoints;
+
     // 英語表示
     document.getElementById("round-number-en")
         .textContent = roundNumber;
@@ -437,6 +443,9 @@ function displayMapProgress(lastBadgeId) {
 
     document.getElementById("badge-total-en")
         .textContent = totalBadgeCount;
+
+    document.getElementById("remaining-points-en")
+        .textContent = remainingPoints;
 
 }
 
@@ -456,7 +465,10 @@ async function initializeProgressPage() {
     displayGameProgress();
 
     // 日本一周の進捗情報を表示
-    displayMapProgress(progress.lastBadgeId);
+    displayMapProgress(
+        progress.lastBadgeId,
+        progress.points
+    );
 
     // 獲得済みの県番号一覧を取得
     const earnedPrefectureNumbers =
