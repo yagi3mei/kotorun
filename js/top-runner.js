@@ -47,7 +47,7 @@ runners.forEach(runner => {
         speech.lang = "ja-JP";
 
         // 少しゆっくり話す
-        speech.rate = 0.9;
+        speech.rate = 1.0;
 
         // 発話
         speechSynthesis.speak(speech);

@@ -608,7 +608,7 @@ function displayPrefectureBadges(prefectureNumber, lastBadgeId) {
             );
 
             speech.lang = "ja-JP";
-            speech.rate = 0.9;
+            speech.rate = 1.0;
 
             speechSynthesis.speak(speech);
 
@@ -643,7 +643,7 @@ function openPrefectureModal(prefectureNumber, lastBadgeId) {
         );
 
         speech.lang = "ja-JP";
-        speech.rate = 0.9;
+        speech.rate = 1.0;
 
         speechSynthesis.speak(speech);
 

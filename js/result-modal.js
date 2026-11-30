@@ -126,7 +126,7 @@ function setupBadgeModalRunner() {
             new SpeechSynthesisUtterance(runnerSpeech);
 
         speech.lang = "ja-JP";
-        speech.rate = 0.9;
+        speech.rate = 1.0;
 
         speechSynthesis.speak(speech);
 
@@ -272,7 +272,7 @@ function showBadgeModal(earnedBadges) {
                 new SpeechSynthesisUtterance(badge.speech);
 
             speech.lang = "ja-JP";
-            speech.rate = 0.9;
+            speech.rate = 1.0;
 
             speechSynthesis.speak(speech);
 
