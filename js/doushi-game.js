@@ -174,7 +174,7 @@ function showQuestion() {
         [...currentQuestion.display].length;
 
     answerDisplay.style.width =
-        `${answerLength + 1}em`;
+        `${answerLength}em`;
 
     answerDisplay.classList.remove("verb-blue");
     answerDisplay.textContent = verb.stem;
