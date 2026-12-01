@@ -27,6 +27,7 @@ setInterval(() => {
 }, 500);
 
 
+
 // ランナーをクリックしたときの音声
 runners.forEach(runner => {
 
@@ -35,10 +36,37 @@ runners.forEach(runner => {
         // 前の発話が残っていたら停止
         speechSynthesis.cancel();
 
-        // クリックしたランナーに応じて言葉を決める
-        const message = runner.classList.contains("upper-runner")
-            ? "メニューをえらんでね"
-            : "がんばって";
+        // 上のランナー：学習メニューの提案
+        const upperMessages = [
+            "学習の記録でバッジを確認しよう！",
+            "言葉のたんごかるたは面白いよ！",
+            "数を勉強しませんか？",
+            "時間の勉強はどうですか？",
+            "文法で動詞活用をやってみよう！",
+            "カタカナの練習もしてみよう！",
+            "からだのことばを勉強してみよう！",
+            "家族のことばを勉強しよう！",
+            "数え方知っているかな？",
+            "日付や曜日の勉強も面白いよ！"
+        ];
+
+        // 下のランナー：応援・励まし
+        const lowerMessages = [
+            "がんばって！",
+            "いいちょうし！",
+            "あせらずいこう！",
+            "たのしくれんしゅうしよう！",
+            "そのちょうし！"
+        ];
+
+        // クリックしたランナーに応じてセリフを選ぶ
+        const messages = runner.classList.contains("upper-runner")
+            ? upperMessages
+            : lowerMessages;
+
+        // セリフをランダムに選択
+        const message =
+            messages[Math.floor(Math.random() * messages.length)];
 
         // 音声を作成
         const speech = new SpeechSynthesisUtterance(message);
@@ -46,7 +74,7 @@ runners.forEach(runner => {
         // 日本語で発音
         speech.lang = "ja-JP";
 
-        // 少しゆっくり話す
+        // 話す速度
         speech.rate = 1.0;
 
         // 発話
