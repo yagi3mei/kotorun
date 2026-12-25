@@ -1,0 +1,212 @@
+<!-- =========================================
+   File: keiyoushi-game.html
+   Purpose: 形容詞活用ゲームのHTML
+   Author: やぎさん
+   Created: 2026-12-25
+
+   Notes:
+   - 形容詞の活用を練習するゲーム
+   - い形容詞・な形容詞の活用を選択肢から選ぶ
+   - 結果表示には共通のresult-modal.jsを使用する
+========================================= -->
+
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>形容詞ゲーム</title>
+
+
+    <!-- =====================================
+        共通CSS
+    ===================================== -->
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/layout.css">
+
+
+    <!-- =====================================
+        ゲーム共通CSS
+    ===================================== -->
+
+    <link rel="stylesheet" href="css/game.css">
+
+
+    <!-- =====================================
+        形容詞ゲーム専用CSS
+    ===================================== -->
+
+    <link rel="stylesheet" href="css/keiyoushi.css">
+
+
+    <!-- =====================================
+        Google Analytics
+    ===================================== -->
+
+    <script async
+        src="https://www.googletagmanager.com/gtag/js?id=G-B80JQLPCH4">
+    </script>
+
+    <script src="js/analytics.js"></script>
+
+</head>
+
+
+<body>
+
+    <!-- =====================================
+        ヘッダー・ステータス表示
+    ===================================== -->
+
+    <div class="header">
+
+        <!-- ロゴ -->
+        <header class="top-header">
+
+            <a href="index.html">
+
+                <img
+                    src="images/kotorun-logo.png"
+                    alt="ことラン"
+                    class="app-logo">
+
+            </a>
+
+        </header>
+
+
+        <!-- タイマー -->
+        <div id="timer-display">
+            0.00
+        </div>
+
+
+        <!-- 残り問題数 -->
+        <div id="remaining-display">
+            のこり：0
+        </div>
+
+
+        <!-- ミス数 -->
+        <div id="miss-display">
+            ミス：0
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+        イラスト
+    ===================================== -->
+
+    <div class="image-container">
+
+        <img
+            id="adjectiveImage"
+            src=""
+            alt="">
+
+
+        <!-- 否定を表す×印 -->
+        <svg
+            id="negative-mark"
+            class="hidden"
+            viewBox="0 0 100 100"
+            aria-hidden="true">
+
+            <line
+                x1="10" y1="10"
+                x2="90" y2="90">
+            </line>
+
+            <line
+                x1="90" y1="10"
+                x2="10" y2="90">
+            </line>
+
+        </svg>
+
+    </div>
+
+
+    <!-- =====================================
+        問題文
+    ===================================== -->
+
+    <div
+        id="questionText"
+        class="question-area">
+    </div>
+
+
+    <!-- =====================================
+        正解表示
+    ===================================== -->
+
+    <div
+        id="answer-display"
+        class="answer-display">
+    </div>
+
+
+    <!-- =====================================
+        選択肢
+    ===================================== -->
+
+    <div
+        id="choicesContainer"
+        class="choices-area">
+    </div>
+
+
+    <!-- =====================================
+        戻るボタン
+    ===================================== -->
+
+    <div class="button-area">
+
+        <button
+            id="back-btn">
+
+            <span class="back-btn-japanese">
+                もどる
+            </span>
+
+            <span class="back-btn-english">
+                Back
+            </span>
+
+        </button>
+
+    </div>
+
+
+    <!-- =====================================
+        ミス音
+    ===================================== -->
+
+    <audio
+        id="sound-wrong"
+        src="sounds/wrong.mp3">
+    </audio>
+
+
+    <!-- =====================================
+        ゲーム処理
+    ===================================== -->
+
+    <script
+        type="module"
+        src="js/keiyoushi-game.js">
+    </script>
+
+</body>
+
+</html>

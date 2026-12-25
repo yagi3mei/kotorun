@@ -1,0 +1,319 @@
+/* =====================================
+   形容詞ゲーム検証用
+   adjective.css
+===================================== */
+
+
+/* =========================
+   ゲーム画面全体
+========================= */
+
+body {
+
+    width: 100%;
+
+    max-width: 600px;
+
+    margin: 0 auto;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =========================
+   イラスト
+========================= */
+
+.image-container {
+
+    position: relative;
+
+    width: 50%;
+
+    max-width: 360px;
+
+    margin: 0 auto 12px;
+
+    box-sizing: border-box;
+
+}
+
+#adjectiveImage {
+
+    width: 100%;
+
+    height: auto;
+
+    display: block;
+
+}
+
+
+/* 否定を表す×印 */
+
+#negative-mark {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    pointer-events: none;
+
+}
+
+#negative-mark line {
+
+    stroke: red;
+
+    stroke-width: 7;
+
+    stroke-linecap: round;
+
+}
+
+
+/* =========================
+   問題文
+========================= */
+
+.question-area {
+
+    width: 100%;
+
+    max-width: 400px;
+
+    margin: 0 auto 12px;
+
+    padding: 0 10px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    font-size: 1.25rem;
+
+    font-weight: bold;
+
+    line-height: 1.5;
+
+}
+
+
+/* 読み仮名 */
+
+.question-reading {
+
+    display: block;
+
+    color: black;
+
+    font-size: 1rem;
+
+    font-weight: normal;
+
+}
+
+
+/* =========================
+   正解・表示語幹
+========================= */
+
+.answer-display {
+
+    width: 100%;
+
+    min-height: 2.8em;
+
+    margin: 8px auto;
+
+    text-align: center;
+
+    color: red;
+
+    font-size: 1.4rem;
+
+    font-weight: bold;
+
+    line-height: 1.5;
+
+}
+
+
+/* 回答前の表示語幹 */
+
+.answer-display.adjective-blue {
+
+    color: blue;
+
+}
+
+
+/* =========================
+   選択肢
+========================= */
+
+.choices-area {
+
+    width: 100%;
+
+    max-width: 400px;
+
+    margin: 0 auto;
+
+    padding: 0 10px;
+
+    box-sizing: border-box;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10px;
+
+}
+
+
+.choice-button {
+
+    min-height: 52px;
+
+    padding: 8px 6px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 12px;
+
+    background-color: white;
+
+    font-size: 1.25rem;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+
+/* 正解時の選択肢 */
+
+.choice-button.correct {
+
+    background-color: #90ee90;
+
+}
+
+
+/* 回答前の語幹 */
+
+.adjective-blue {
+
+    color: blue;
+
+    font-size: 1.15em;
+
+    font-weight: bold;
+
+    text-decoration: underline;
+
+    text-underline-offset: 4px;
+
+}
+
+
+/* 正解 */
+
+.adjective-red {
+
+    color: red;
+
+    font-weight: bold;
+
+}
+
+
+/* =========================
+   戻るボタン
+========================= */
+
+.button-area {
+
+    margin-top: 14px;
+
+}
+
+
+/* =========================
+   スマートフォン
+========================= */
+
+@media (max-width: 480px) {
+
+    body {
+
+        width: 100%;
+
+        max-width: 100%;
+
+        margin: 0;
+
+        padding: 0 8px;
+
+        box-sizing: border-box;
+
+    }
+
+
+    .image-container {
+
+        width: 70%;
+
+        max-width: 300px;
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+        margin-bottom: 8px;
+
+    }
+
+
+    .question-area {
+
+        font-size: 1.15rem;
+
+        margin-bottom: 10px;
+
+    }
+
+
+    .answer-display {
+
+        font-size: 1.25rem;
+
+    }
+
+
+    .question-reading {
+
+    font-size: 0.9rem;
+
+    }
+
+
+    .choice-button {
+
+        min-height: 48px;
+
+        font-size: 1.15rem;
+
+        border-radius: 10px;
+
+    }
+
+}

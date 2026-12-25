@@ -1,0 +1,177 @@
+<!-- =========================================
+   File: keiyoushi-game.html
+   Purpose: 形容詞ゲーム検証用HTML
+   Notes:
+   - 形容詞ゲームの表示・動作を検証する
+   - 本番の共通CSSを利用する
+   - 結果保存・結果モーダルは使用しない
+========================================= -->
+
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>形容詞ゲーム検証</title>
+
+    <!-- 本番の共通CSS -->
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/layout.css">
+
+    <!-- 検証用CSS -->
+    <link rel="stylesheet" href="css/adjective.css">
+
+</head>
+
+<body>
+
+    <!-- =====================================
+        ヘッダー・ステータス表示
+    ===================================== -->
+
+    <div class="header">
+
+        <!-- ロゴ -->
+        <header class="top-header">
+
+            <a href="../index.html">
+
+                <img
+                    src="../images/kotorun-logo.png"
+                    alt="ことラン"
+                    class="app-logo">
+
+            </a>
+
+        </header>
+
+        <!-- タイマー -->
+        <div id="timer-display">
+            0.00
+        </div>
+
+        <!-- 残り問題数 -->
+        <div id="remaining-display">
+            のこり：24
+        </div>
+
+        <!-- ミス数 -->
+        <div id="miss-display">
+            ミス：0
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+        イラスト
+    ===================================== -->
+
+    <div class="image-container">
+
+        <img
+            id="adjectiveImage"
+            src=""
+            alt="">
+
+        <!-- 否定を表す×印 -->
+        <svg
+            id="negative-mark"
+            class="hidden"
+            viewBox="0 0 100 100"
+            aria-hidden="true">
+
+            <line
+                x1="10" y1="10"
+                x2="90" y2="90">
+
+            </line>
+
+            <line
+                x1="90" y1="10"
+                x2="10" y2="90">
+
+            </line>
+
+        </svg>
+
+    </div>
+
+
+    <!-- =====================================
+        問題文
+    ===================================== -->
+
+    <div id="questionText"
+         class="question-area">
+
+    </div>
+
+
+    <!-- =====================================
+        正解表示・表示語幹
+    ===================================== -->
+
+    <div
+        id="answer-display"
+        class="answer-display">
+
+    </div>
+
+
+    <!-- =====================================
+        選択肢
+    ===================================== -->
+
+    <div
+        id="choicesContainer"
+        class="choices-area">
+
+    </div>
+
+
+    <!-- =====================================
+        戻るボタン
+    ===================================== -->
+
+    <div class="button-area">
+
+        <button id="back-btn">
+
+            <span class="back-btn-japanese">
+                もどる
+            </span>
+
+            <span class="back-btn-english">
+                Back
+            </span>
+
+        </button>
+
+    </div>
+
+
+    <!-- ミス音 -->
+    <audio
+        id="sound-wrong"
+        src="../sounds/wrong.mp3">
+
+    </audio>
+
+
+    <!-- ゲーム処理 -->
+    <script
+        type="module"
+        src="js/keiyoushi-game.js">
+
+    </script>
+
+</body>
+
+</html>

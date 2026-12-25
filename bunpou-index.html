@@ -4,10 +4,11 @@
      Purpose: 文法カテゴリの入口画面
      Author: やぎさん
      Created: 2026-10-02
+     Updated: 2026-12-25: けいようしゲームを追加
 
      Notes:
      - 文法カテゴリのメニュー画面
-     - 現在はどうしゲームのみ
+     - どうしゲーム・けいようしゲーム
 ========================================= -->
 <!DOCTYPE html>
 <html lang="ja">
@@ -77,6 +78,17 @@
             </small>
         </button>
 
+        <!-- けいようしゲーム -->
+        <button onclick="goKeiyoushiGame()">
+            <span class="menu-title-japanese">けいようしかつようゲーム</span>
+            <br>
+            <span class="menu-title-english">Adjective Conjugation</span>
+            <br>
+            <small>
+                けいようしの かたちを れんしゅう
+            </small>
+        </button>
+
         <!-- 学習者向け説明 -->
         <small>
 
@@ -100,6 +112,14 @@
 
             location.href =
                 "doushi-index.html";
+
+        }
+
+        // けいようしゲームへ
+        function goKeiyoushiGame() {
+
+            location.href =
+                "keiyoushi-index.html";
 
         }
 

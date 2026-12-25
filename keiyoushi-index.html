@@ -1,0 +1,124 @@
+
+<!-- =========================================
+     File: keiyoushi-index.html
+     Purpose: 形容詞ゲームの入口画面
+     Author: やぎさん
+     Created: 2026-12-25
+
+     Notes:
+     - 形容詞ゲームのメニュー画面
+========================================= -->
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>けいようしゲーム</title>
+
+    <!-- 共通 -->
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/layout.css">
+
+    <!-- Google Analytics -->
+    <script async
+        src="https://www.googletagmanager.com/gtag/js?id=G-B80JQLPCH4">
+    </script>
+
+    <script src="js/analytics.js"></script>
+
+</head>
+
+<body>
+
+    <div class="header">
+
+        <!-- ロゴ -->
+        <header class="top-header">
+
+            <a href="index.html">
+
+                <img src="images/kotorun-logo.png"
+                     alt="ことラン"
+                     class="app-logo">
+
+            </a>
+
+        </header>
+
+        <button id="back-btn-top" onclick="goBack()">
+            <span class="back-btn-japanese">もどる</span>
+            <span class="back-btn-english">Back</span>
+        </button>
+
+    </div>
+
+    <!-- メニュー -->
+    <div class="menu">
+
+        <h1>
+            <span class="title-japanese">
+                けいようしゲーム
+            </span>
+            <span class="title-english">
+                Adjective Game
+            </span>
+        </h1>
+
+        <!-- みんなの日本語 初級Ⅰ -->
+        <button onclick="goKeiyoushiGame()">
+            <span class="menu-title-japanese">
+                みんなの日本語 初級Ⅰ
+            </span>
+            <br>
+            <span class="menu-title-english">
+                Minna no Nihongo Beginner I
+            </span>
+            <br>
+            <small>
+                い形容詞・な形容詞の かたちを れんしゅう
+            </small>
+        </button>
+
+        <!-- 学習者向け説明 -->
+        <small>
+
+            <span class="menu-description-japanese">
+                にほんごの ぶんぽうを<br>
+                れんしゅうする ゲームです。
+            </span>
+            <br>
+            <span class="menu-description-english">
+                A game to practice Japanese grammar.
+            </span>
+
+        </small>
+
+    </div>
+
+    <script>
+
+        // 形容詞ゲームへ
+        function goKeiyoushiGame() {
+
+            location.href =
+                "keiyoushi-subindex.html?level=I";
+
+        }
+
+        // 戻る
+        function goBack() {
+
+            location.href =
+                "bunpou-index.html";
+
+        }
+
+    </script>
+
+</body>
+</html>
