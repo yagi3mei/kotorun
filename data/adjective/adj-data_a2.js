@@ -16,7 +16,7 @@ export default [
                 image: "atatakai.png",
                 imageNote: "暖かい冬の日・晴れた空・外で遊ぶ子ども",
                 display: "暖かい（あたたかい）",
-                speech: "きょうはあたたかいです。",
+                speech: "きょうわあたたかいです。",
                 correctChoice: "い",
                 wrongChoices: ["く", "くて", "くない"],
                 note: ""
@@ -28,7 +28,7 @@ export default [
                 image: "atatakai.png",
                 imageNote: "暖かい冬の日・晴れた空・外で遊ぶ子ども・×印",
                 display: "暖かくない（あたたかくない）",
-                speech: "きょうはあたたかくないです。",
+                speech: "きょうわあたたかくないです。",
                 correctChoice: "くない",
                 wrongChoices: ["いくない", "いない", "いじゃない"],
                 note: ""
@@ -40,7 +40,7 @@ export default [
                 image: "atatakai.png",
                 imageNote: "暖かい冬の日",
                 display: "暖かかった（あたたかかった）",
-                speech: "きょねんのふゆはあたたかかったです。",
+                speech: "きょねんのふゆわあたたかかったです。",
                 correctChoice: "かった",
                 wrongChoices: ["い", "くなかった", "いかった"],
                 note: ""
@@ -52,7 +52,7 @@ export default [
                 image: "atatakai.png",
                 imageNote: "暖かい冬の日・×印",
                 display: "暖かくなかった（あたたかくなかった）",
-                speech: "きょねんのふゆはあたたかくなかったです。",
+                speech: "きょねんのふゆわあたたかくなかったです。",
                 correctChoice: "くなかった",
                 wrongChoices: ["いかった", "いなかった", "いじゃなかった"],
                 note: ""
@@ -76,7 +76,7 @@ export default [
                 image: "atatakai.png",
                 imageNote: "暖かい冬の日・晴れた空",
                 display: "暖かくて（あたたかくて）",
-                speech: "きょうはあたたかくて、きもちがいいです。",
+                speech: "きょうわあたたかくて、きもちがいいです。",
                 correctChoice: "くて",
                 wrongChoices: ["い", "いで", "くです"],
                 note: ""
@@ -101,7 +101,7 @@ export default [
                 image: "atarashii.png",
                 imageNote: "新しい自転車・きれいな状態",
                 display: "新しい（あたらしい）",
-                speech: "このじてんしゃはあたらしいです。",
+                speech: "このじてんしゃわあたらしいです。",
                 correctChoice: "しい",
                 wrongChoices: ["しく", "しくて", "しくない"],
                 note: ""
@@ -113,7 +113,7 @@ export default [
                 image: "atarashii.png",
                 imageNote: "新しい自転車・×印",
                 display: "新しくない（あたらしくない）",
-                speech: "このじてんしゃはあたらしくないです。",
+                speech: "このじてんしゃわあたらしくないです。",
                 correctChoice: "しくない",
                 wrongChoices: ["しいくない", "しいない", "しいじゃない"],
                 note: ""
@@ -125,7 +125,7 @@ export default [
                 image: "atarashii.png",
                 imageNote: "新しい自転車",
                 display: "新しかった（あたらしかった）",
-                speech: "きょねん、このじてんしゃはあたらしかったです。",
+                speech: "きょねん、このじてんしゃわあたらしかったです。",
                 correctChoice: "しかった",
                 wrongChoices: ["しい", "しくなかった", "しいかった"],
                 note: ""
@@ -137,7 +137,7 @@ export default [
                 image: "atarashii.png",
                 imageNote: "新しい自転車・×印",
                 display: "新しくなかった（あたらしくなかった）",
-                speech: "きょねん、このじてんしゃはあたらしくなかったです。",
+                speech: "きょねん、このじてんしゃわあたらしくなかったです。",
                 correctChoice: "しくなかった",
                 wrongChoices: ["しいかった", "いなかった", "しいじゃなかった"],
                 note: ""
@@ -161,7 +161,7 @@ export default [
                 image: "atarashii.png",
                 imageNote: "新しい自転車",
                 display: "新しくて（あたらしくて）",
-                speech: "このじてんしゃはあたらしくて、かっこいいです。",
+                speech: "このじてんしゃわあたらしくて、かっこいいです。",
                 correctChoice: "しくて",
                 wrongChoices: ["しい", "しいで", "しくです"],
                 note: ""
@@ -186,7 +186,7 @@ export default [
                 image: "atsui_cha.png",
                 imageNote: "湯気が上がっている熱いお茶",
                 display: "熱い（あつい）",
-                speech: "このおちゃはあついです。",
+                speech: "このおちゃわあついです。",
                 correctChoice: "い",
                 wrongChoices: ["く", "くて", "くない"],
                 note: ""
@@ -198,7 +198,7 @@ export default [
                 image: "atsui_cha.png",
                 imageNote: "湯気が上がっている熱いお茶・×印",
                 display: "熱くない（あつくない）",
-                speech: "このおちゃはあつくないです。",
+                speech: "このおちゃわあつくないです。",
                 correctChoice: "くない",
                 wrongChoices: ["いくない", "いない", "いじゃない"],
                 note: ""
@@ -210,7 +210,7 @@ export default [
                 image: "atsui_cha.png",
                 imageNote: "湯気が上がっている熱いお茶",
                 display: "熱かった（あつかった）",
-                speech: "きのう、このおちゃはあつかったです。",
+                speech: "きのう、このおちゃわあつかったです。",
                 correctChoice: "かった",
                 wrongChoices: ["い", "くなかった", "いかった"],
                 note: ""
@@ -222,7 +222,7 @@ export default [
                 image: "atsui_cha.png",
                 imageNote: "湯気が上がっている熱いお茶・×印",
                 display: "熱くなかった（あつくなかった）",
-                speech: "きのう、このおちゃはあつくなかったです。",
+                speech: "きのう、このおちゃわあつくなかったです。",
                 correctChoice: "くなかった",
                 wrongChoices: ["いかった", "いなかった", "いじゃなかった"],
                 note: ""
@@ -246,7 +246,7 @@ export default [
                 image: "atsui_cha.png",
                 imageNote: "湯気が上がっている熱いお茶",
                 display: "熱くて（あつくて）",
-                speech: "このおちゃはあつくて、おいしいです。",
+                speech: "このおちゃわあつくて、おいしいです。",
                 correctChoice: "くて",
                 wrongChoices: ["い", "いで", "くです"],
                 note: ""
@@ -271,7 +271,7 @@ export default [
                 image: "abunai.png",
                 imageNote: "車がたくさん走っている交通量の多い道路・危険な様子",
                 display: "危ない（あぶない）",
-                speech: "このみちはあぶないです。",
+                speech: "このみちわあぶないです。",
                 correctChoice: "ない",
                 wrongChoices: ["なかった", "なかったら", "なかったです"],
                 note: ""
@@ -283,7 +283,7 @@ export default [
                 image: "abunai.png",
                 imageNote: "交通量の多い道路・×印",
                 display: "危なくない（あぶなくない）",
-                speech: "このみちはあぶなくないです。",
+                speech: "このみちわあぶなくないです。",
                 correctChoice: "なくない",
                 wrongChoices: ["ないくない", "ないない", "ないじゃない"],
                 note: ""
@@ -295,7 +295,7 @@ export default [
                 image: "abunai.png",
                 imageNote: "車がたくさん走っている交通量の多い道路",
                 display: "危なかった（あぶなかった）",
-                speech: "きのう、このみちはあぶなかったです。",
+                speech: "きのう、このみちわあぶなかったです。",
                 correctChoice: "なかった",
                 wrongChoices: ["ない", "なくなかった", "ないかった"],
                 note: ""
@@ -307,7 +307,7 @@ export default [
                 image: "abunai.png",
                 imageNote: "交通量の多い道路・×印",
                 display: "危なくなかった（あぶなくなかった）",
-                speech: "きのう、このみちはあぶなくなかったです。",
+                speech: "きのう、このみちわあぶなくなかったです。",
                 correctChoice: "なくなかった",
                 wrongChoices: ["ないかった", "ないなかった", "ないじゃなかった"],
                 note: ""
@@ -331,7 +331,7 @@ export default [
                 image: "abunai.png",
                 imageNote: "車がたくさん走っている交通量の多い道路",
                 display: "危なくて（あぶなくて）",
-                speech: "このみちはあぶなくて、こわいです。",
+                speech: "このみちわあぶなくて、こわいです。",
                 correctChoice: "なくて",
                 wrongChoices: ["ない", "ないで", "なくです"],
                 note: ""

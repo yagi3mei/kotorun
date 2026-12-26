@@ -17,7 +17,7 @@ export default [
         image: "aozora.png",
         imageNote: "青空",
         display: "青い（あおい）",
-        speech: "そらはあおいです。",
+        speech: "そらわあおいです。",
         correctChoice: "い",
         wrongChoices: ["く", "くて", "くない"],
         note: ""
@@ -29,7 +29,7 @@ export default [
         image: "aozora.png",
         imageNote: "曇り空・×印",
         display: "青くない（あおくない）",
-        speech: "そらはあおくないです。",
+        speech: "そらわあおくないです。",
         correctChoice: "くない",
         wrongChoices: ["いくない", "いない", "いじゃない"],
         note: ""
@@ -41,7 +41,7 @@ export default [
         image: "aozora.png",
         imageNote: "青空",
         display: "青かった（あおかった）",
-        speech: "きのう、そらはあおかったです。",
+        speech: "きのう、そらわあおかったです。",
         correctChoice: "かった",
         wrongChoices: ["い", "くなかった", "じゃなかった"],
         note: ""
@@ -53,7 +53,7 @@ export default [
         image: "aozora.png",
         imageNote: "曇り空・×印",
         display: "青くなかった（あおくなかった）",
-        speech: "きのう、そらはあおくなかったです。",
+        speech: "きのう、そらわあおくなかったです。",
         correctChoice: "くなかった",
         wrongChoices: ["い", "いなかった", "いじゃなかった"],
         note: ""
@@ -99,7 +99,7 @@ export default [
         image: "atsui.png",
         imageNote: "暑い夏・汗を流しながらスイカを食べる子ども・8月カレンダー",
         display: "暑い（あつい）",
-        speech: "なつはあついです。",
+        speech: "なつわあついです。",
         correctChoice: "い",
         wrongChoices: ["く", "くて", "くない"],
         note: ""
@@ -111,7 +111,7 @@ export default [
         image: "fuyu.png",
         imageNote: "1月カレンダー・海で泳ごうとしている男の子・寒そうで嫌な顔",
         display: "暑くない（あつくない）",
-        speech: "ふゆはあつくないです。",
+        speech: "ふゆわあつくないです。",
         correctChoice: "くない",
         wrongChoices: ["いくない", "いない", "いじゃない"],
         note: ""
@@ -123,7 +123,7 @@ export default [
         image: "atsui.png",
         imageNote: "暑い夏",
         display: "暑かった（あつかった）",
-        speech: "きのうはあつかったです。",
+        speech: "きのうわあつかったです。",
         correctChoice: "かった",
         wrongChoices: ["い", "くなかった", "いじゃなかった"],
         note: ""
@@ -135,7 +135,7 @@ export default [
         image: "atsui.png",
         imageNote: "暑い夏・×印",
         display: "暑くなかった（あつくなかった）",
-        speech: "きのうはあつくなかったです。",
+        speech: "きのうわあつくなかったです。",
         correctChoice: "くなかった",
         wrongChoices: ["い", "いなかった", "いじゃなかった"],
         note: ""
@@ -159,7 +159,7 @@ export default [
         image: "atsui.png",
         imageNote: "暑い夏",
         display: "暑くて（あつくて）",
-        speech: "なつはあつくて、きらいです。",
+        speech: "なつわあつくて、きらいです。",
         correctChoice: "くて",
         wrongChoices: ["い", "いで", "くです"],
         note: ""
@@ -181,7 +181,7 @@ export default [
         image: "akaikuruma.png",
         imageNote: "赤い車",
         display: "赤い（あかい）",
-        speech: "このくるまはあかいです。",
+        speech: "このくるまわあかいです。",
         correctChoice: "い",
         wrongChoices: ["く", "くて", "くない"],
         note: ""
@@ -193,7 +193,7 @@ export default [
         image: "akaikuruma.png",
         imageNote: "赤い車・×印",
         display: "赤くない（あかくない）",
-        speech: "このくるまはあかくないです。",
+        speech: "このくるまわあかくないです。",
         correctChoice: "くない",
         wrongChoices: ["いくない", "いない", "いじゃない"],
         note: ""
@@ -205,7 +205,7 @@ export default [
         image: "akaikuruma.png",
         imageNote: "赤い車",
         display: "赤かった（あかかった）",
-        speech: "きのうみたくるまはあかかったです。",
+        speech: "きのうみたくるまわあかかったです。",
         correctChoice: "かった",
         wrongChoices: ["い", "くなかった", "じゃなかった"],
         note: ""
@@ -217,7 +217,7 @@ export default [
         image: "akaikuruma.png",
         imageNote: "赤い車・×印",
         display: "赤くなかった（あかくなかった）",
-        speech: "きのうみたくるまはあかくなかったです。",
+        speech: "きのうみたくるまわあかくなかったです。",
         correctChoice: "くなかった",
         wrongChoices: ["い", "いなかった", "いじゃなかった"],
         note: ""
@@ -241,7 +241,7 @@ export default [
         image: "akaikuruma.png",
         imageNote: "赤い車",
         display: "赤くて（あかくて）",
-        speech: "このくるまはあかくて、かっこいいです。",
+        speech: "このくるまわあかくて、かっこいいです。",
         correctChoice: "くて",
         wrongChoices: ["い", "いで", "くです"],
         note: ""
@@ -263,7 +263,7 @@ export default [
         image: "akarui.png",
         imageNote: "明るい部屋",
         display: "明るい（あかるい）",
-        speech: "このへやはあかるいです。",
+        speech: "このへやわあかるいです。",
         correctChoice: "い",
         wrongChoices: ["く", "くて", "くない"],
         note: ""
@@ -275,7 +275,7 @@ export default [
         image: "akarui.png",
         imageNote: "明るい部屋・×印",
         display: "明るくない（あかるくない）",
-        speech: "このへやはあかるくないです。",
+        speech: "このへやわあかるくないです。",
         correctChoice: "くない",
         wrongChoices: ["いくない", "いない", "いじゃない"],
         note: ""
@@ -287,7 +287,7 @@ export default [
         image: "akarui.png",
         imageNote: "明るい部屋",
         display: "明るかった（あかるかった）",
-        speech: "きのう、このへやはあかるかったです。",
+        speech: "きのう、このへやわあかるかったです。",
         correctChoice: "かった",
         wrongChoices: ["い", "くなかった", "いじゃなかった"],
         note: ""
@@ -299,7 +299,7 @@ export default [
         image: "akarui.png",
         imageNote: "明るい部屋・×印",
         display: "明るくなかった（あかるくなかった）",
-        speech: "きのう、このへやはあかるくなかったです。",
+        speech: "きのう、このへやわあかるくなかったです。",
         correctChoice: "くなかった",
         wrongChoices: ["い", "いなかった", "いじゃなかった"],
         note: ""
@@ -323,7 +323,7 @@ export default [
         image: "akarui.png",
         imageNote: "明るい部屋",
         display: "明るくて（あかるくて）",
-        speech: "このへやはあかるくて、ひろいです。",
+        speech: "このへやわあかるくて、ひろいです。",
         correctChoice: "くて",
         wrongChoices: ["い", "いで", "くです"],
         note: ""

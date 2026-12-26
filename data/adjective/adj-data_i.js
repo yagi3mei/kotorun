@@ -17,7 +17,7 @@ export default [
         image: "tenki_ii.png",
         imageNote: "太陽が出ていて、空が青い晴れた天気",
         display: "いい",
-        speech: "きょうはてんきがいいです。",
+        speech: "きょうわてんきがいいです。",
         correctChoice: "いい",
         wrongChoices: ["く", "くて", "くない"],
         note: ""
@@ -29,7 +29,7 @@ export default [
         image: "tenki_ii.png",
         imageNote: "太陽が出ていて、空が青い晴れた天気・×印",
         display: "良くない（よくない）",
-        speech: "きょうはてんきがよくないです。",
+        speech: "きょうわてんきがよくないです。",
         correctChoice: "くない",
         wrongChoices: ["い", "いくない", "くて"],
         note: ""
@@ -41,7 +41,7 @@ export default [
         image: "tenki_ii.png",
         imageNote: "太陽が出ていて、空が青い晴れた天気",
         display: "良かった（よかった）",
-        speech: "きのうはてんきがよかったです。",
+        speech: "きのうわてんきがよかったです。",
         correctChoice: "かった",
         wrongChoices: ["い", "くなかった", "くない"],
         note: ""
@@ -53,7 +53,7 @@ export default [
         image: "tenki_ii.png",
         imageNote: "太陽が出ていて、空が青い晴れた天気・×印",
         display: "良くなかった（よくなかった）",
-        speech: "きのうはてんきがよくなかったです。",
+        speech: "きのうわてんきがよくなかったです。",
         correctChoice: "くなかった",
         wrongChoices: ["かった", "いなかった", "くない"],
         note: ""
@@ -65,7 +65,7 @@ export default [
         image: "tenki_ii.png",
         imageNote: "太陽が出ていて、空が青い晴れた天気",
         display: "いい",
-        speech: "きょうはいいてんきです。",
+        speech: "きょうわいいてんきです。",
         correctChoice: "いい",
         wrongChoices: ["いな", "く", "かった"],
         note: ""
@@ -77,7 +77,7 @@ export default [
         image: "tenki_ii.png",
         imageNote: "太陽が出ていて、空が青い晴れた天気",
         display: "良くて（よくて）",
-        speech: "きょうはてんきがよくて、やまがきれいです。",
+        speech: "きょうわてんきがよくて、やまがきれいです。",
         correctChoice: "くて",
         wrongChoices: ["い", "かった", "いで"],
         note: ""
@@ -99,7 +99,7 @@ export default [
         image: "isogashii.png",
         imageNote: "机に本やノートがたくさんあり、時計を気にしながら汗して作業している人",
         display: "忙しい（いそがしい）",
-        speech: "このひとはいそがしいです。",
+        speech: "このひとわいそがしいです。",
         correctChoice: "しい",
         wrongChoices: ["しく", "しくて", "しくない"],
         note: ""
@@ -111,7 +111,7 @@ export default [
         image: "isogashii.png",
         imageNote: "No.1と同じ場面・イラスト全体に大きな×印",
         display: "忙しくない（いそがしくない）",
-        speech: "このひとはいそがしくないです。",
+        speech: "このひとわいそがしくないです。",
         correctChoice: "しくない",
         wrongChoices: ["しいくない", "しいない", "しいじゃない"],
         note: ""
@@ -123,7 +123,7 @@ export default [
         image: "isogashii.png",
         imageNote: "机に本やノートがたくさんあり、時計を気にしながら汗して作業している人",
         display: "忙しかった（いそがしかった）",
-        speech: "きのう、このひとはいそがしかったです。",
+        speech: "きのう、このひとわいそがしかったです。",
         correctChoice: "しかった",
         wrongChoices: ["しい", "しくなかった", "しいかった"],
         note: ""
@@ -135,7 +135,7 @@ export default [
         image: "isogashii.png",
         imageNote: "No.3と同じ場面・イラスト全体に大きな×印",
         display: "忙しくなかった（いそがしくなかった）",
-        speech: "きのう、このひとはいそがしくなかったです。",
+        speech: "きのう、このひとわいそがしくなかったです。",
         correctChoice: "しくなかった",
         wrongChoices: ["しいかった", "しいなかった", "しいじゃなかった"],
         note: ""
@@ -147,7 +147,7 @@ export default [
         image: "isogashii.png",
         imageNote: "机に本やノートがたくさんあり、時計を気にしながら汗して作業している人",
         display: "忙しい（いそがしい）",
-        speech: "いそがしいひとは、じかんがありません。",
+        speech: "いそがしいひとわ、じかんがありません。",
         correctChoice: "しい",
         wrongChoices: ["しいな", "しく", "しいの"],
         note: ""
@@ -159,7 +159,7 @@ export default [
         image: "isogashii.png",
         imageNote: "机に本やノートがたくさんあり、時計を気にしながら汗して作業している人",
         display: "忙しくて（いそがしくて）",
-        speech: "きょうはいそがしくて、やすむじかんがありません。",
+        speech: "きょうわいそがしくて、やすむじかんがありません。",
         correctChoice: "しくて",
         wrongChoices: ["しい", "しいで", "しくです"],
         note: ""
@@ -181,7 +181,7 @@ export default [
         image: "itai.png",
         imageNote: "歯が痛くて、頬に手を当てている人。痛そうな表情＋虫歯の絵",
         display: "痛い（いたい）",
-        speech: "はがいたいです。",
+        speech: "ハがいたいです。",
         correctChoice: "い",
         wrongChoices: ["く", "くて", "くない"],
         note: ""
@@ -193,7 +193,7 @@ export default [
         image: "itai.png",
         imageNote: "No.1と同じ場面・イラスト全体に大きな×印",
         display: "痛くない（いたくない）",
-        speech: "はがいたくないです。",
+        speech: "ハがいたくないです。",
         correctChoice: "くない",
         wrongChoices: ["いくない", "いない", "いじゃない"],
         note: ""
@@ -205,7 +205,7 @@ export default [
         image: "itai.png",
         imageNote: "歯が痛くて、頬に手を当てている人。痛そうな表情＋虫歯の絵",
         display: "痛かった（いたかった）",
-        speech: "きのう、はがいたかったです。",
+        speech: "きのう、ハがいたかったです。",
         correctChoice: "かった",
         wrongChoices: ["い", "くなかった", "いかった"],
         note: ""
@@ -217,7 +217,7 @@ export default [
         image: "itai.png",
         imageNote: "No.3と同じ場面・イラスト全体に大きな×印",
         display: "痛くなかった（いたくなかった）",
-        speech: "きのう、はがいたくなかったです。",
+        speech: "きのう、ハがいたくなかったです。",
         correctChoice: "くなかった",
         wrongChoices: ["いかった", "いなかった", "いじゃなかった"],
         note: ""
@@ -241,7 +241,7 @@ export default [
         image: "itai.png",
         imageNote: "歯が痛くて、食事ができない人",
         display: "痛くて（いたくて）",
-        speech: "はがいたくて、ごはんをたべません。",
+        speech: "ハがいたくて、ごはんをたべません。",
         correctChoice: "くて",
         wrongChoices: ["い", "いで", "くです"],
         note: ""
@@ -275,7 +275,7 @@ export default [
         image: "iroiro.png",
         imageNote: "色や形が違う、いろいろな種類のケーキが並んでいる",
         display: "色々で（いろいろで）",
-        speech: "このみせのけーきは、かたちもいろもいろいろで、きれいです。",
+        speech: "このみせのけーきわ、かたちもいろもいろいろで、きれいです。",
         correctChoice: "で",
         wrongChoices: ["です", "な", "くて"],
         note: ""

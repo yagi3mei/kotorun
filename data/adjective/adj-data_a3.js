@@ -17,7 +17,7 @@ export default [
         image: "amai.png",
         imageNote: "ケーキにハチミツがたっぷりかかっている。そばにハニーポットがある",
         display: "甘い（あまい）",
-        speech: "このけーきはあまいです。",
+        speech: "このけーきわあまいです。",
         correctChoice: "い",
         wrongChoices: ["く", "くて", "くない"],
         note: ""
@@ -29,7 +29,7 @@ export default [
         image: "amai.png",
         imageNote: "ケーキにハチミツがたっぷりかかっている。そばにハニーポットがある・×印",
         display: "甘くない（あまくない）",
-        speech: "このけーきはあまくないです。",
+        speech: "このけーきわあまくないです。",
         correctChoice: "くない",
         wrongChoices: ["いくない", "いない", "いじゃない"],
         note: ""
@@ -41,7 +41,7 @@ export default [
         image: "amai.png",
         imageNote: "ケーキにハチミツがたっぷりかかっている。そばにハニーポットがある",
         display: "甘かった（あまかった）",
-        speech: "きのうたべたけーきはあまかったです。",
+        speech: "きのうたべたけーきわあまかったです。",
         correctChoice: "かった",
         wrongChoices: ["い", "くなかった", "いかった"],
         note: ""
@@ -53,7 +53,7 @@ export default [
         image: "amai.png",
         imageNote: "ケーキにハチミツがたっぷりかかっている。そばにハニーポットがある・×印",
         display: "甘くなかった（あまくなかった）",
-        speech: "きのうたべたけーきはあまくなかったです。",
+        speech: "きのうたべたけーきわあまくなかったです。",
         correctChoice: "くなかった",
         wrongChoices: ["いかった", "いなかった", "いじゃなかった"],
         note: ""
@@ -77,7 +77,7 @@ export default [
         image: "amai.png",
         imageNote: "ケーキにハチミツがたっぷりかかっている。そばにハニーポットがある",
         display: "甘くて（あまくて）",
-        speech: "このけーきはあまくて、おいしいです。",
+        speech: "このけーきわあまくて、おいしいです。",
         correctChoice: "くて",
         wrongChoices: ["い", "いで", "くです"],
         note: ""
