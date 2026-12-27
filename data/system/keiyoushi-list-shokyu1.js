@@ -8,6 +8,7 @@ const availableKeiyoushi = [
     "i",
     "o1",
     "o2",
+    "ka",
 ];
 
 export default availableKeiyoushi;
