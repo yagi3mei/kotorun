@@ -2,13 +2,8 @@
 // 形容詞ゲームで使用できるデータ一覧
 
 const availableKeiyoushi = [
-    "a1",
-    "a2",
-    "a3",
-    "i",
-    "o1",
-    "o2",
-    "ka",
+    "a1", "a2", "a3", "i", "o1", "o2",
+    "ka", "ki", "ku", "ke", "ko",
 ];
 
 export default availableKeiyoushi;
