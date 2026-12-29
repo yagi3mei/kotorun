@@ -64,7 +64,7 @@ export default [
         display: "細かい（こまかい）",
         speech: "ばすにのるので、こまかいおかねをよういしました。",
         correctChoice: "い",
-        wrongChoices: ["な", "くない", "かった"],
+        wrongChoices: ["くて", "くない", "かった"],
         note: ""
       },
       {

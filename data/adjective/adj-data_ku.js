@@ -18,7 +18,7 @@ export default [
         image: "kurai_room.png",
         imageNote: "明かりがなく、暗い部屋",
         display: "暗い（くらい）",
-        speech: "このへやわくらいです。",
+        speech: "このヘやわくらいです。",
         correctChoice: "い",
         wrongChoices: ["く", "かった", "くて"],
         note: ""
@@ -30,7 +30,7 @@ export default [
         image: "kurai_room.png",
         imageNote: "No.1と同じ場面・イラスト全体に大きな×印",
         display: "暗くない（くらくない）",
-        speech: "このへやわくらくないです。",
+        speech: "このヘやわくらくないです。",
         correctChoice: "くない",
         wrongChoices: ["い", "かった", "くて"],
         note: ""
@@ -42,7 +42,7 @@ export default [
         image: "kurai_room.png",
         imageNote: "明かりがなく、暗い部屋",
         display: "暗かった（くらかった）",
-        speech: "きのうのへやわくらかったです。",
+        speech: "きのうのヘやわくらかったです。",
         correctChoice: "かった",
         wrongChoices: ["い", "くない", "くて"],
         note: ""
@@ -54,7 +54,7 @@ export default [
         image: "kurai_room.png",
         imageNote: "No.3と同じ場面・イラスト全体に大きな×印",
         display: "暗くなかった（くらくなかった）",
-        speech: "きのうのへやわくらくなかったです。",
+        speech: "きのうのヘやわくらくなかったです。",
         correctChoice: "くなかった",
         wrongChoices: ["かった", "い", "くて"],
         note: ""
@@ -66,7 +66,7 @@ export default [
         image: "kurai_room.png",
         imageNote: "明かりがなく、暗い部屋",
         display: "暗い（くらい）",
-        speech: "このへやわくらいへやです。",
+        speech: "このヘやわくらいヘやです。",
         correctChoice: "い",
         wrongChoices: ["くない", "かった", "くて"],
         note: ""
@@ -78,7 +78,7 @@ export default [
         image: "kurai_room.png",
         imageNote: "明かりがなく、暗い部屋",
         display: "暗くて（くらくて）",
-        speech: "このへやわくらくて、よくみえません。",
+        speech: "このヘやわくらくて、よくみえません。",
         correctChoice: "くて",
         wrongChoices: ["い", "かった", "くない"],
         note: ""

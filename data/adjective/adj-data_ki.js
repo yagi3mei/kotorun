@@ -100,7 +100,7 @@ export default [
         image: "kirei.png",
         imageNote: "きれいに片付いて掃除された明るい部屋",
         display: "綺麗です（きれいです）",
-        speech: "このへやわきれいです。",
+        speech: "このヘやわきれいです。",
         correctChoice: "です",
         wrongChoices: ["じゃありません", "くない", "じゃありませんでした"],
         note: ""
@@ -112,7 +112,7 @@ export default [
         image: "kirei.png",
         imageNote: "No.1と同じ場面・イラスト全体に大きな×印",
         display: "綺麗じゃありません（きれいじゃありません）",
-        speech: "このへやわきれいじゃありません。",
+        speech: "このヘやわきれいじゃありません。",
         correctChoice: "じゃありません",
         wrongChoices: ["です", "くない", "じゃありませんでした"],
         note: ""
@@ -124,7 +124,7 @@ export default [
         image: "kirei.png",
         imageNote: "きれいに片付いて掃除された明るい部屋",
         display: "綺麗でした（きれいでした）",
-        speech: "きのうのへやわきれいでした。",
+        speech: "きのうのヘやわきれいでした。",
         correctChoice: "でした",
         wrongChoices: ["です", "くない", "じゃありませんでした"],
         note: ""
@@ -136,7 +136,7 @@ export default [
         image: "kirei.png",
         imageNote: "No.3と同じ場面・イラスト全体に大きな×印",
         display: "綺麗じゃありませんでした（きれいじゃありませんでした）",
-        speech: "きのうのへやわきれいじゃありませんでした。",
+        speech: "きのうのヘやわきれいじゃありませんでした。",
         correctChoice: "じゃありませんでした",
         wrongChoices: ["です", "くない", "でした"],
         note: ""
@@ -148,7 +148,7 @@ export default [
         image: "kirei.png",
         imageNote: "きれいに片付いて掃除された明るい部屋",
         display: "綺麗な（きれいな）",
-        speech: "ここわきれいなへやです。",
+        speech: "ここわきれいなヘやです。",
         correctChoice: "な",
         wrongChoices: ["です", "でした", "で"],
         note: ""
@@ -160,7 +160,7 @@ export default [
         image: "kirei.png",
         imageNote: "きれいに片付いて掃除された明るい部屋",
         display: "綺麗で（きれいで）",
-        speech: "このへやわきれいで、きもちがいいです。",
+        speech: "このヘやわきれいで、きもちがいいです。",
         correctChoice: "で",
         wrongChoices: ["です", "な", "でした"],
         note: ""
