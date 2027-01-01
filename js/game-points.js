@@ -341,6 +341,8 @@ const GAME_POINTS = Object.freeze({
         "su1": Object.freeze({ fullPoints: 24, halfPoints: 12 }),
         "su2": Object.freeze({ fullPoints: 6, halfPoints: 3 }),
         "se": Object.freeze({ fullPoints: 6, halfPoints: 3 }),
+        "ta1": Object.freeze({ fullPoints: 24, halfPoints: 12 }),
+        "ta2": Object.freeze({ fullPoints: 12, halfPoints: 6 }),
     }),
 
     // けいようしゲーム（ランダム）
@@ -361,6 +363,8 @@ const GAME_POINTS = Object.freeze({
         "su1": Object.freeze({ fullPoints: 24, halfPoints: 12 }),
         "su2": Object.freeze({ fullPoints: 6, halfPoints: 3 }),
         "se": Object.freeze({ fullPoints: 6, halfPoints: 3 }),
+        "ta1": Object.freeze({ fullPoints: 24, halfPoints: 12 }),
+        "ta2": Object.freeze({ fullPoints: 12, halfPoints: 6 }),
     })
 
 });
